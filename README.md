@@ -210,8 +210,8 @@ Reliability is a feature.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=iamfoysal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&cache_seconds=86400" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamfoysal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Most used languages" />
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=iamfoysal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub statistics" />
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=iamfoysal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 
 <br/>
 
@@ -219,7 +219,7 @@ Reliability is a feature.
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iamfoysal&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" width="100%" />
+<img src="https://ghchart.rshah.org/2563EB/iamfoysal" alt="GitHub contribution chart" width="100%" />
 
 </div>
 
