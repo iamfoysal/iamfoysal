@@ -1,25 +1,22 @@
 <div align="center">
 
-# Kawsar Alam Foysal
+<img src="assets/banner.png" alt="Kawsar Alam Foysal — Senior Backend & AI Engineer" width="100%" />
 
-### Software Engineer · Backend Engineering · AI Integration · Automation
+<br/>
 
-**Building scalable backend systems, AI-powered applications, reliable APIs, and intelligent automation.**
+<a href="https://github.com/iamfoysal">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=760&lines=Senior+Backend+%26+AI+Engineer;Scalable+APIs+%C2%B7+LLM+Systems+%C2%B7+Automation;Building+reliable+software.+Engineering+for+scale." alt="Typing headline" />
+</a>
 
-<p>
-  <a href="https://github.com/iamfoysal">
-    <img src="https://img.shields.io/github/followers/iamfoysal?label=Follow&style=for-the-badge&logo=github" alt="GitHub followers" />
-  </a>
-  <a href="https://www.linkedin.com/in/kawsaralam101/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:foysalf652@gmail.com?subject=Hello%20from%20GitHub">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://stackoverflow.com/users/17486887/foysalf652">
-    <img src="https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" />
-  </a>
-</p>
+<br/>
+
+<a href="https://github.com/iamfoysal?tab=followers"><img src="https://img.shields.io/github/followers/iamfoysal?label=Follow&style=for-the-badge&logo=github&color=2563EB" alt="GitHub followers" /></a>
+<a href="https://www.linkedin.com/in/kawsaralam101/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://termssh.xyz"><img src="https://img.shields.io/badge/TermSSH-Live-111827?style=for-the-badge&logo=gnubash&logoColor=white" alt="TermSSH" /></a>
+<a href="https://buymeacoffee.com/iamfoysal"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
+<a href="mailto:foysalf652@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=iamfoysal&style=flat-square&color=2563EB&label=Profile+Views" alt="Profile views" />
 
@@ -27,174 +24,176 @@
 
 ---
 
-## 👨‍💻 About Me
+## 👋 Start Here — Find What You Need in 30 Seconds
 
-I’m a **Software Engineer** specializing in backend engineering, API development, **AI integration**, system integration, and automation.
+| 👔 For Recruiters | 🤝 For Clients & Founders | 👨‍💻 For Developers |
+| --- | --- | --- |
+| Senior backend & AI engineer focused on scalable APIs, LLM systems, and production reliability. | I turn AI ideas into dependable products: architecture, APIs, RAG, agents, and automation. | Explore TermSSH, Django systems, data pipelines, and my production AI blueprint. |
+| [LinkedIn](https://www.linkedin.com/in/kawsaralam101/) · [Email](mailto:foysalf652@gmail.com) | [TermSSH](https://termssh.xyz) · [Work with me](https://buymeacoffee.com/iamfoysal) | [Repositories](https://github.com/iamfoysal?tab=repositories) · [Writing](https://buymeacoffee.com/iamfoysal/posts) |
 
-I build software with a focus on **scalability, maintainability, reliability, and production readiness**. My work spans backend services, AI-powered applications, full-stack platforms, database-driven systems, web scraping, third-party integrations, and workflow automation.
-
-I also enjoy integrating **LLMs and AI services into real-world applications** — connecting AI capabilities with APIs, business logic, databases, automation workflows, and existing software systems.
-
-I primarily work with **Python, Django, FastAPI, PHP, Laravel, Symfony, PostgreSQL, Redis, Docker, and Linux**, along with modern frontend technologies such as **Vue.js, React, Next.js, JavaScript, and TypeScript**.
-
-```text
-Backend Engineering    ████████████████████
-API Development        ████████████████████
-AI Integration         ███████████████████░
-Automation             ███████████████████░
-Database Systems       ███████████████████░
-Frontend Engineering   █████████████████░░░
-DevOps & Deployment    █████████████████░░░
-```
-
-### Current Focus
-
-- ⚙️ Designing scalable backend architectures and REST APIs
-- 🧠 Integrating LLMs and AI capabilities into production applications
-- 🤖 Building AI-powered automation and intelligent workflows
-- 🔌 Developing AI/API integrations with existing business systems
-- 🐍 Building production applications with Python, Django, and FastAPI
-- 🕷️ Developing web scraping and data-processing pipelines
-- 🗄️ Designing reliable database, caching, and background-job workflows
-- 🐳 Containerizing and deploying applications with Docker and Linux
-- 📐 Improving system design, performance, maintainability, and observability
+> **Currently:** Building production AI systems and maintaining **TermSSH**, a free SSH terminal service for the community. Open to selected senior engineering roles, AI integration projects, and technical collaborations.
 
 ---
 
-## 🌐 Community Project
+## 🧭 Who I Am
 
-### [TermSSH](https://termssh.xyz/)
+I'm **Kawsar Alam Foysal**, a **Senior Backend & AI Engineer** specializing in backend architecture, API platforms, LLM integration, system integration, and intelligent automation.
 
-A free SSH terminal service built for the community. Try it at [termssh.xyz](https://termssh.xyz/).
+I design software the way production demands it: **clear boundaries, explicit contracts, measurable reliability, and AI that earns its complexity.** My work spans backend services, AI-powered applications, full-stack platforms, database-driven systems, web scraping, third-party integrations, and workflow automation — with a focus on scalability, maintainability, security, and production readiness.
 
----
+**Core stack:** Python · Django · FastAPI · PHP · Laravel · Symfony · Node.js · PostgreSQL · Redis · Celery · Docker · Linux · Vue.js · React · Next.js · TypeScript
 
-## 🛠️ Engineering Stack
-
-### Backend & Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,php,laravel,symfony,nodejs,java,c" alt="Backend technologies" />
-</p>
-
-### AI & Intelligent Systems
-
-<p>
-  <img src="https://img.shields.io/badge/LLM-Integration-111827?style=for-the-badge" alt="LLM Integration" />
-  <img src="https://img.shields.io/badge/AI-Agents-111827?style=for-the-badge" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/RAG-Systems-111827?style=for-the-badge" alt="RAG Systems" />
-  <img src="https://img.shields.io/badge/Prompt-Engineering-111827?style=for-the-badge" alt="Prompt Engineering" />
-  <img src="https://img.shields.io/badge/AI-Automation-111827?style=for-the-badge" alt="AI Automation" />
-</p>
-
-**Areas:** LLM APIs · AI Agents · RAG · Tool Calling · Structured Outputs · Prompt Engineering · AI Automation · AI-Assisted Data Processing
-
-### Frontend
-
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs" alt="Frontend technologies" />
-</p>
-
-### Data & Infrastructure
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux" alt="Database and infrastructure technologies" />
-</p>
-
-### Development & Automation
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,selenium,postman" alt="Development and automation tools" />
-</p>
-
----
-
-## ⚡ What I Build
-
-### 🏗️ Backend Systems
-
-I design and develop backend applications with a focus on clear architecture, maintainable business logic, secure API design, background processing, caching, and production reliability.
-
-**Technologies:** Django · Django REST Framework · FastAPI · Laravel · Symfony · Node.js
-
-### 🧠 AI-Powered Applications
-
-I integrate modern AI and LLM capabilities into existing and new applications to build intelligent, context-aware features.
-
-**Focus:** LLM Integration · AI APIs · RAG · AI Agents · Tool Calling · Structured Outputs · Prompt Engineering · Context Management
-
-Examples include:
-
-- AI assistants and conversational interfaces
-- AI-powered search and knowledge retrieval
-- Document analysis and information extraction
-- Intelligent classification and routing
-- Content generation and transformation
-- AI-assisted decision-support workflows
-- Natural-language interfaces for existing systems
-
-### 🤖 AI Automation & Agents
-
-I build AI-assisted automation systems that combine **LLMs, APIs, business logic, databases, and external tools** to automate multi-step workflows.
-
-**Focus:** AI Agents · Workflow Automation · API Orchestration · Tool Integration · Background Processing · Human-in-the-Loop Workflows
-
-### 🔌 APIs & Integrations
-
-I build REST APIs and integrations that connect applications with external platforms, AI providers, and business services.
-
-**Focus:** API Architecture · Authentication · Webhooks · Third-party APIs · AI APIs · Background Jobs · Real-time Workflows
-
-### 🕷️ Web Scraping & Data Automation
-
-I build automation systems that collect, process, normalize, and transform web data into structured information for applications and downstream workflows.
-
-**Focus:** Python · Selenium · Web Scraping · Browser Automation · Data Extraction · Data Pipelines
-
-### 🗄️ Data & Application Infrastructure
-
-I work with relational databases, caching systems, queues, and background processing to create efficient and dependable application architectures.
-
-**Technologies:** PostgreSQL · MySQL · Redis · SQL · Celery
-
-### 🚀 Deployment & Operations
-
-I deploy and maintain applications in Linux-based environments with an emphasis on reliability, security, and reproducible deployments.
-
-**Technologies:** Docker · Linux · Nginx · Git · Application Servers
-
----
-
-## 🧩 AI Engineering Interests
-
-I'm particularly interested in the intersection of **traditional software engineering and modern AI systems**.
-
-```text
-User / Application
-       │
-       ▼
-   Backend API
-       │
-       ├──── Business Logic
-       │
-       ├──── Database / Cache
-       │
-       ├──── External APIs
-       │
-       └──── AI Layer
-                │
-                ├── LLM
-                ├── RAG / Knowledge
-                ├── Tools & Functions
-                ├── Agents
-                └── Automation
+```mermaid
+flowchart LR
+    U[Users & Applications] --> GW[API Gateway & Permissions]
+    GW --> BE[Backend Services]
+    BE --> BL[Business Logic]
+    BE --> DB[(Database & Cache)]
+    BE --> EXT[External APIs]
+    BE --> AI[AI Layer]
+    AI --> LLM[LLM]
+    AI --> RAG[RAG & Knowledge]
+    AI --> TOOLS[Tools & Functions]
+    AI --> AG[Agents & Automation]
+    BE --> OBS[Observability · Evaluation · Security]
 ```
 
 My focus is not simply calling an AI API — it is integrating AI into **reliable software architecture** where models work together with application logic, data, permissions, APIs, and automation.
 
 ---
 
-## 🧠 Engineering Principles
+## 🚀 Featured Work
+
+| Project | What it shows | Link |
+| --- | --- | --- |
+| 🌐 **TermSSH** | Free web-based SSH terminal service with MFA and credential encryption — secure remote operations from anywhere | [termssh.xyz](https://termssh.xyz) |
+| 🛡️ **Sentinel** | Full-stack system split into dedicated backend and frontend services | [Backend](https://github.com/iamfoysal/sentinel-backend) · [Frontend](https://github.com/iamfoysal/sentinel-frontend) |
+| 🏢 **Django SaaS Application** | SaaS-style Django application architecture | [Repository](https://github.com/iamfoysal/Django-Saas-Application) |
+| 💼 **Payroll Management System** | Django + Next.js business system for payroll workflows | [Repository](https://github.com/iamfoysal/django-nextjs-payroll-management-system) |
+| ✈️ **Google Flight Scraper** | Python web-scraping tool for flight search data | [Repository](https://github.com/iamfoysal/google-flight) |
+| 🤖 **Telegram GPT Bot** | Telegram bot integrating OpenAI GPT-4 with chat history and email notifications | [Repository](https://github.com/iamfoysal/tele_bot) |
+
+<details>
+<summary><b>📚 More repositories worth exploring</b></summary>
+
+<br/>
+
+- [django-chatkit](https://github.com/iamfoysal/django-chatkit) — Django real-time chat plugin
+- [django-quill-editor](https://github.com/iamfoysal/django-quill-editor) — Quill.js integration for Django forms and admin
+- [best-django-resource](https://github.com/iamfoysal/best-django-resource) — Curated Django packages and resources
+- [geolocation-bangladesh](https://github.com/iamfoysal/geolocation-bangladesh) — Bangladesh geolocation data project
+- [hotelprice](https://github.com/iamfoysal/hotelprice) — Selenium automation for hotel price collection
+- [django-graphql](https://github.com/iamfoysal/django-graphql) — GraphQL API with Django and Graphene
+
+</details>
+
+---
+
+## ✍️ Writing — Engineering in Public
+
+I publish practical, production-focused engineering notes:
+
+- 📘 **[Beyond the API Call: A Practical Blueprint for Production AI Systems](https://buymeacoffee.com/iamfoysal/beyond-api-call-a-practical-blueprint-production-ai-systems)** — permissions, RAG, structured outputs, guarded tools, reliability, observability, and a pre-launch checklist
+- 📗 **[AI Is Not Just an API Call: How I Integrate LLMs Into Real Production Systems](https://buymeacoffee.com/iamfoysal/ai-is-not-just-api-call-how-i-integrate-llms-into-real-production-systems)** — the architecture behind dependable LLM features
+- 🚀 **[Introducing TermSSH — Your Terminal, Anywhere!](https://buymeacoffee.com/iamfoysal/introducing-termssh-your-terminal-anywhere)** — the community SSH terminal I built and maintain
+
+---
+
+## ⚡ What I Build
+
+<details open>
+<summary><b>🏗️ Backend Systems & APIs</b></summary>
+
+<br/>
+
+Clear architecture, maintainable business logic, secure API design, background processing, caching, and production reliability.
+
+**Technologies:** Django · Django REST Framework · FastAPI · Laravel · Symfony · Node.js
+
+</details>
+
+<details>
+<summary><b>🧠 AI-Powered Applications</b></summary>
+
+<br/>
+
+LLM integration, RAG, AI agents, tool calling, structured outputs, prompt engineering, AI search, document analysis, intelligent classification, and natural-language interfaces for existing systems.
+
+</details>
+
+<details>
+<summary><b>🤖 AI Automation & Agents</b></summary>
+
+<br/>
+
+Multi-step workflows combining LLMs, APIs, business logic, databases, and external tools — with human-in-the-loop where it matters.
+
+</details>
+
+<details>
+<summary><b>🔌 Integrations, Scraping & Data Pipelines</b></summary>
+
+<br/>
+
+REST APIs, authentication, webhooks, third-party and AI APIs, real-time workflows, Selenium browser automation, and pipelines that turn messy web data into structured, reliable information.
+
+</details>
+
+<details>
+<summary><b>🗄️ Data, Infrastructure & Deployment</b></summary>
+
+<br/>
+
+PostgreSQL · MySQL · Redis · Celery · Docker · Linux · Nginx — dependable data layers, queues, caching, and reproducible Linux deployments.
+
+</details>
+
+---
+
+## 🛠️ Engineering Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,django,fastapi,php,laravel,symfony,nodejs,java,c" alt="Backend and languages" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/LLM-Integration-111827?style=for-the-badge" alt="LLM Integration" />
+<img src="https://img.shields.io/badge/RAG-Systems-111827?style=for-the-badge" alt="RAG Systems" />
+<img src="https://img.shields.io/badge/AI-Agents-111827?style=for-the-badge" alt="AI Agents" />
+<img src="https://img.shields.io/badge/Tool-Calling-111827?style=for-the-badge" alt="Tool Calling" />
+<img src="https://img.shields.io/badge/Prompt-Engineering-111827?style=for-the-badge" alt="Prompt Engineering" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=js,ts,vue,react,nextjs" alt="Frontend technologies" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,linux" alt="Data and infrastructure" />
+<img src="https://skillicons.dev/icons?i=git,github,selenium,postman" alt="Tools" />
+
+</div>
+
+| Domain | Depth | Evidence in this profile |
+| --- | --- | --- |
+| Backend Engineering | Architecture, APIs, auth, queues, caching | TermSSH, Sentinel, SaaS and payroll systems |
+| AI Integration | LLM APIs, RAG, agents, tool calling, structured outputs | Production AI blueprint, GPT bot, AI writing |
+| Automation | Scraping, browser automation, data pipelines | Flight and hotel data tools |
+| Data & Infrastructure | PostgreSQL, Redis, Celery, Docker, Linux | Production deployments and background-job workflows |
+| Frontend | Vue, React, Next.js, TypeScript | Full-stack platforms and product interfaces |
+
+---
+
+## 🧠 How I Engineer
+
+> **Good architecture is not about adding more boxes — it is about creating clear boundaries, explicit contracts, and systems that can evolve safely.**
+
+| Priority | How I approach it |
+| --- | --- |
+| **Boundaries** | Keep business capabilities isolated and responsibilities explicit. |
+| **Contracts** | Design stable APIs, events, and interfaces before coupling implementations. |
+| **Data ownership** | Give each domain a clear source of truth, protected behind its service boundary. |
+| **Resilience** | Queues, retries, timeouts, caching, and graceful degradation where they add value. |
+| **Observability** | Structured logs, metrics, and actionable alerts for important workflows. |
+| **Pragmatism** | Start simple, remove accidental coupling, add complexity only when the system earns it. |
 
 ```text
 Readable code over clever code.
@@ -205,130 +204,41 @@ Measure before optimizing.
 Reliability is a feature.
 ```
 
-I value:
-
-- **Clean architecture** — clear separation of responsibilities
-- **Maintainability** — software should remain understandable as it grows
-- **Reliability** — systems should fail predictably and recover gracefully
-- **Practical AI** — use AI where it creates measurable product value
-- **Performance** — optimize based on evidence and real bottlenecks
-- **Security** — treat security as part of engineering, not an afterthought
-- **Automation** — automate repetitive processes wherever it creates real value
-
 ---
-
-## 🧭 Architecture Thinking
-
-> **Good architecture is not about adding more boxes — it is about creating clear boundaries, explicit contracts, and systems that can evolve safely.**
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🔴 Accidental
-
-<sub>GROWN, NOT DESIGNED</sub>
-
-```text
- Web UI ───┐
- Auth ─────┼──► Shared DB ◄──┬─ Billing
- Orders ───┤                 ├─ Reports
- Email ────┘                 └─ Notify
-```
-
-- Everything talks to everything
-- One shared database, no ownership
-- A small change creates a large blast radius
-- Failures cascade across unrelated features
-
-</td>
-<td width="50%" valign="top">
-
-### 🟢 Intentional
-
-<sub>DESIGNED TO EVOLVE</sub>
-
-```text
- Client
-   │
- API Gateway
-   │
- ┌──────────┬──────────┬──────────┐
- Orders   Billing    Reports
-   │          │          │
-Orders DB  Billing DB  Reports DB
-       \       │       /
-          Event Bus
-```
-
-- Clear tiers and bounded contexts
-- Each service owns its data
-- Contracts over implementation details
-- Services can scale, deploy, and fail independently
-
-</td>
-</tr>
-</table>
-
-### My Architecture Priorities
-
-| Priority | How I approach it |
-| --- | --- |
-| **Boundaries** | Keep business capabilities isolated and responsibilities explicit. |
-| **Contracts** | Design stable APIs, events, and interfaces before coupling implementations. |
-| **Data ownership** | Give each domain a clear source of truth and protect it behind its service boundary. |
-| **Resilience** | Use queues, retries, timeouts, caching, and graceful degradation where they add value. |
-| **Observability** | Make important workflows measurable with structured logs, metrics, and actionable alerts. |
-| **Pragmatism** | Start simple, remove accidental coupling, and introduce complexity only when the system earns it. |
 
 ## 📊 GitHub Activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iamfoysal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&cache_seconds=86400" alt="GitHub Statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=iamfoysal&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&cache_seconds=86400" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamfoysal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Most used languages" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamfoysal&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=86400" alt="Most Used Languages" />
+<br/>
 
-<br /><br />
+<img src="https://streak-stats.demolab.com/?user=iamfoysal&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub contribution streak" />
 
-<img width="70%" src="https://streak-stats.demolab.com?user=iamfoysal&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Contribution Streak" />
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=iamfoysal&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" width="100%" />
 
 </div>
 
 ---
 
-## 🔗 Explore My Work
-
-<p align="center">
-  <a href="https://github.com/iamfoysal?tab=repositories"><strong>Repositories</strong></a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/iamfoysal?tab=achievements"><strong>Achievements</strong></a>
-  &nbsp;•&nbsp;
-  <a href="https://stackoverflow.com/users/17486887/foysalf652"><strong>Stack Overflow</strong></a>
-  &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/kawsaralam101/"><strong>LinkedIn</strong></a>
-</p>
-
----
-
-## 🤝 Let's Connect
+## 🤝 Let's Build Something Reliable
 
 I'm interested in engineering challenges involving **backend systems, AI-powered applications, APIs, automation, intelligent workflows, and scalable web platforms**.
 
-I'm open to selected **software engineering opportunities, freelance projects, AI integration projects, and technical collaborations**.
+I'm open to selected **senior software engineering opportunities, freelance projects, AI integration projects, and technical collaborations**.
 
 <div align="center">
 
-<a href="mailto:foysalf652@gmail.com?subject=Hello%20from%20GitHub">
-  <img src="https://img.shields.io/badge/Let's%20Talk-foysalf652%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact me" />
-</a>
+<a href="https://www.linkedin.com/in/kawsaralam101/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:foysalf652@gmail.com"><img src="https://img.shields.io/badge/Email-foysalf652%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://buymeacoffee.com/iamfoysal"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me a Coffee" /></a>
 
-<a href="https://buymeacoffee.com/iamfoysal">
-  <img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support%20My%20Work-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy me a coffee" />
-</a>
+<br/><br/>
 
-<br /><br />
-
-<sub>Building reliable software. Automating intelligently. Engineering for scale.</sub>
+**Building reliable software. Automating intelligently. Engineering for scale.**
 
 </div>
